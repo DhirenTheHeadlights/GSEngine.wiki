@@ -16,3 +16,13 @@ _**Features**_
 - Editor utilizing ImGui for debugging, runtime adjustments, and hot reloading of game code.
 - Dedicated server tool using WinSock with upcoming support for universal network-sync variable flags; currently supports network sync for user input and entity-component data.
 - Function-callback input system to allow easy keymapping and minimize redundant polling/input data.
+
+_**Components**_
+
+GSEngine is constructed with six main components:
+- Core: Fundamental features such as a global clock, entity registries, scene management, JSON utility, and more.
+- Audio: Performs audio processing and playback management.
+- Graphics: Performs render loop, shader creation & management, entity render-relevant data, Vulkan & OpenGL integration, and more.
+- Physics: Implements a custom grounds-up low profile mathematics library, physics calculations, entity physics and motion components, and more.
+- Network: Winsock implementation and automatic data serialization/deserialization for network sync as well as socket binding and other minor networking utilities.
+- Platform: Handles back-end Vulkan and GLFW implementation, platform-specific requirements, as well as input handling and debug utilities.
