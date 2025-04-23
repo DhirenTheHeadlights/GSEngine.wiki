@@ -17,7 +17,7 @@ _**Features**_
 - Dedicated server tool using WinSock with upcoming support for universal network-sync variable flags; currently supports network sync for user input and entity-component data.
 - Function-callback input system to allow easy keymapping and minimize redundant polling/input data.
 
-_**Components**_
+_**Main Components**_
 
 GSEngine is constructed with six main components:
 - [Core](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Core): Fundamental features such as a global clock, entity registries, scene management, JSON utility, and more.
@@ -26,3 +26,8 @@ GSEngine is constructed with six main components:
 - [Physics](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Physics): Implements a custom grounds-up low profile mathematics library, physics calculations, entity physics and motion components, and more.
 - [Network](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Network): Winsock implementation and automatic data serialization/deserialization for network sync as well as socket binding and other minor networking utilities.
 - [Platform](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Platform): Handles back-end Vulkan and GLFW implementation, platform-specific requirements, as well as input handling and debug utilities.
+
+_**Secondary Components**_
+The following components are not part of the engine itself, but use the aforementioned engine components to provide the end product:
+-[Game](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Game): The actual game logic, largely utilizing GSEngine's provided scenes, models, textures, and entity-component systems while the engine does the heavy lifting.
+-[Server](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Server): This runs a non-rendering version of the regular game loop in conjunction with a server update loop, which then synchronizes using the Network component's built-in reception & update process. Currently runs a command-line dedicated server interface.
