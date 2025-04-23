@@ -20,7 +20,7 @@ _**Features**_
 _**Components**_
 
 GSEngine is constructed with six main components:
-- Core: Fundamental features such as a global clock, entity registries, scene management, JSON utility, and more.
+- : Fundamental features such as a global clock, entity registries, scene management, JSON utility, and more.
 - Audio: Performs audio processing and playback management.
 - Graphics: Performs render loop, shader creation & management, entity render-relevant data, Vulkan & OpenGL integration, and more.
 - Physics: Implements a custom grounds-up low profile mathematics library, physics calculations, entity physics and motion components, and more.
