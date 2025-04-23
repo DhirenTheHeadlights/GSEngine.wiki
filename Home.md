@@ -31,5 +31,5 @@ _**Secondary Components**_
 
 The following components are not part of the engine itself, but use the aforementioned engine components to provide the end product:
 
--[Game](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Game): The actual game logic, largely utilizing GSEngine's provided scenes, models, textures, and entity-component systems while the engine does the heavy lifting.
--[Server](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Server): This runs a non-rendering version of the regular game loop in conjunction with a server update loop, which then synchronizes using the Network component's built-in reception & update process. Currently runs a command-line dedicated server interface.
+- [Game](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Game): The actual game logic, largely utilizing GSEngine's provided scenes, models, textures, and entity-component systems while the engine does the heavy lifting.
+- [Server](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Server): This runs a non-rendering version of the regular game loop in conjunction with a server update loop, which then synchronizes using the Network component's built-in reception & update process. Currently runs a command-line dedicated server interface.
