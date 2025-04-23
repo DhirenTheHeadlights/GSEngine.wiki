@@ -5,6 +5,7 @@ GSEngine is a custom game engine built from the ground up with the goal of provi
 ## _**Features**_
 - Built with C++ 20 modules - requires a compiler and build system that supports this feature.
 - Requires minimal external dependencies with plans of eliminating most in the future.
+- Editor utilizing ImGui for debugging, runtime adjustments, and hot reloading of game code.
 - Custom 3D math library, with support for robust matrix, quaternion, and vector operations. Vectors can optionally be templated for a specific unit-type (SI units are default)
 - Physics engine with broad and narrow phase collision detection, supporting axis-aligned and oriented bounding boxes.
 - Custom entity-component system with support for entity and component queuing using a universal registry.
@@ -13,9 +14,8 @@ GSEngine is a custom game engine built from the ground up with the goal of provi
 - Basic shaders and models are included in the project.
 - Custom model loading from both .obj files with optional .mtl or texture sampler pair, with automatic model reuse to minimize load times.
 - Scene based engine with support for multiple scenes, completely extendable through inheritance.
-- Editor utilizing ImGui for debugging, runtime adjustments, and hot reloading of game code.
-- Dedicated server tool using WinSock with upcoming support for universal network-sync variable flags; currently supports network sync for user input and entity-component data.
 - Function-callback input system to allow easy keymapping and minimize redundant polling/input data.
+- Dedicated server tool using WinSock with upcoming support for universal network-sync variable flags; currently supports network sync for user input and entity-component data.
 
 ### _**Main Components**_
 
