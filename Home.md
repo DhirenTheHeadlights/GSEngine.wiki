@@ -1,8 +1,8 @@
-_**Introduction**_
+# _**Introduction**_
 
 GSEngine is a custom game engine built from the ground up with the goal of providing a simple, yet powerful, framework for game development. The engine is built with C++ 20 modules and is designed to be easily extendable and modifiable. The engine is currently in development, and is not yet feature complete. The engine was originally for a 3D shooter game, but the infrastructure is designed to be easily adapted to other types of games.
 
-_**Features**_
+## _**Features**_
 - Built with C++ 20 modules - requires a compiler and build system that supports this feature.
 - Requires minimal external dependencies with plans of eliminating most in the future.
 - Custom 3D math library, with support for robust matrix, quaternion, and vector operations. Vectors can optionally be templated for a specific unit-type (SI units are default)
@@ -17,17 +17,17 @@ _**Features**_
 - Dedicated server tool using WinSock with upcoming support for universal network-sync variable flags; currently supports network sync for user input and entity-component data.
 - Function-callback input system to allow easy keymapping and minimize redundant polling/input data.
 
-_**Main Components**_
+### _**Main Components**_
 
 GSEngine is constructed with six main components:
-- [Core](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Core): Fundamental features such as a global clock, entity registries, scene management, JSON utility, and more.
-- [Audio](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Audio): Performs audio processing and playback management.
-- [Graphics](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Graphics): Performs render loop, shader creation & management, entity render-relevant data, Vulkan & OpenGL integration, and more.
-- [Physics](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Physics): Implements a custom grounds-up low profile mathematics library, physics calculations, entity physics and motion components, and more.
-- [Network](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Network): Winsock implementation and automatic data serialization/deserialization for network sync as well as socket binding and other minor networking utilities.
 - [Platform](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Platform): Handles back-end Vulkan and GLFW implementation, platform-specific requirements, as well as input handling and debug utilities.
+- [Core](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Core): Fundamental features such as a global clock, entity registries, scene management, JSON utility, and more.
+- [Physics](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Physics): Implements a custom grounds-up low profile mathematics library, physics calculations, entity physics and motion components, and more.
+- [Graphics](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Graphics): Performs render loop, shader creation & management, entity render-relevant data, Vulkan & OpenGL integration, and more.
+- [Audio](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Audio): Performs audio processing and playback management.
+- [Network](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Network): Winsock implementation and automatic data serialization/deserialization for network sync as well as socket binding and other minor networking utilities.
 
-_**Secondary Components**_
+### _**Secondary Components**_
 
 The following components are not part of the engine itself, but use the aforementioned engine components to provide the end product:
 
