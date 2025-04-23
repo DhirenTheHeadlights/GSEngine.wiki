@@ -1,4 +1,4 @@
-# _**Introduction**_
+# _**Introduction**_<img src="https://github.com/user-attachments/assets/bc9c5221-3242-4ec9-bc21-69ffaae8d7fb" width="100" height="100" align="center" />
 
 GSEngine is a custom game engine built from the ground up with the goal of providing a simple, yet powerful, framework for game development. The engine is built with C++ 20 modules and is designed to be easily extendable and modifiable. The engine is currently in development, and is not yet feature complete. The engine was originally for a 3D shooter game, but the infrastructure is designed to be easily adapted to other types of games.
 
