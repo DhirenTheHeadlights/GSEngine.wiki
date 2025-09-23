@@ -1,8 +1,8 @@
-# GSEngine Physics Math Module
+# Physics Math Module
 
 ## Quantities & Units
 
-The GSEngine physics math module introduces a powerful type-safe system for working with physical quantities and units. This system helps prevent errors from mixing incompatible units and enables expressive, readable code for physics, simulation, and graphics applications.
+The math module introduces a powerful type-safe system for working with physical quantities and units. This system helps prevent errors from mixing incompatible units and enables expressive, readable code for physics, simulation, and graphics applications.
 
 ### Overview
 
