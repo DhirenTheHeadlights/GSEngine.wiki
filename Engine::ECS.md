@@ -1,4 +1,4 @@
-# GSEngine Entity Component System (ECS)
+# Entity Component System (ECS)
 
 GSEngine implements a modern, flexible Entity-Component-System architecture that provides a powerful foundation for game development. This document explains the core concepts, usage patterns, and best practices for using the ECS system.
 
