@@ -1,4 +1,4 @@
-# Physics Math Module
+# Math
 
 ## Quantities & Units
 
