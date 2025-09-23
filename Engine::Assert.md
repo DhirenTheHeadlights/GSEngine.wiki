@@ -2,14 +2,6 @@
 
 This module provides a robust assertion mechanism for both release and debug builds.
 
-## Usage
-
-Import the module in your code:
-
-```cpp
-import gse.assert;
-```
-
 ### Asserting Conditions
 
 Use `gse::assert` to verify runtime conditions. If the condition is false, a modal dialog appears with context (file, line, function, comment). For development, you can Abort, Retry (break into debugger), or Ignore.
