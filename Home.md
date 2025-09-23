@@ -3,13 +3,21 @@
 GSEngine is a modular game engine written in modern C++20. It aims to provide a lightweight core that can be extended to fit a wide variety of projects. Originally created for a 3D shooter, the architecture is flexible enough to support many genres.
 ### _**Main Components**_
 
-GSEngine is constructed with six main components:
-- [Platform](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Platform)
-- [Core](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Core)
-- [Physics](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Physics)
-- [Graphics](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Graphics)
+GSEngine is composed of several packages:
+- [Assert](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Assert)
 - [Audio](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Audio)
+- [Engine](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Engine)
+- [Examples](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Examples)
+- [Graphics](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Graphics)
+- [Math](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Math)
 - [Network](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Network)
+- [Physics](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Physics)
+- [Platform](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Platform)
+- [Runtime](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Runtime)
+- [Utility](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Utility)
+- [Vulkan](https://github.com/DhirenTheHeadlights/GSEngine/wiki/Engine::Vulkan)
+
+GSEngine is imported via the `gse` module
 
 ### _**Secondary Components**_
 
